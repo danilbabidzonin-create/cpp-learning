@@ -113,8 +113,8 @@ int main() {
             int id_complete;
             std::cout << "Введи ID задачи: ";
             std::cin >> id_complete;
-            for (int i = 0; i < tasks.size(); i++){
-                if (tasks[i].id == id_complete){
+            for (int i = 0; i < tasks.size(); i++) {
+                if (tasks[i].id == id_complete) {
                     tasks[i].is_done = true;
                     saveToFile(tasks);
                     std::cout << "Задача выполнена!";
